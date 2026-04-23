@@ -104,7 +104,7 @@ Open `index.html` using Live Server in VS Code.
 
 **Kolluri Pranav**
 
-* GitHub: https://github.com/pranavkolluri799-art
+* GitHub: https://github.com/pranavkolluri699-art
 
 ---
 
